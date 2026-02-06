@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: #2da846;
+    border-radius: 10px;
+    font-size: 2rem;
+    color: red;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(222, 225, 191);
+    height: 100vh;
+}
+.heading{
+    color: rgb(23, 22, 21);
+    font-size: 2.5rem;
+    text-decoration: underline;
+}
+.game{
+    height: 350px;
+    width: 350px;
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    column-gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.reset{
+    background-color: rgb(29, 28, 25);
+    color: rgb(112, 75, 75);
+    font-weight: bolder;
+    height: 30px;
+    width: 150px;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+.reset:hover{
+    background-color: rgb(152, 176, 117);
+}
+#msg{
+    color: #2da846;
+    font-size: 4rem;
+}
+.hide{
+    display: none;
+}
